@@ -1,6 +1,9 @@
 # Welcome to the kodkollektivet.se wiki!
 
-## This instructions guide you to set up the development environment.
+## This instructions guide you to set up the development environment and understand the application.
+
+# Diagrams, flowcharts and related
+[General overview](https://drive.google.com/file/d/0Bzd3vno6_BwVcTFEbHVCbzlpLWM/view?usp=sharing)
 
 ### Client
 Run the client in nodejs.
